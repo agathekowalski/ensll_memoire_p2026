@@ -9,6 +9,8 @@ title: accueil
 
 **Création sonore immersive au théâtre antique d’Argentomagus**
 
+[![](https://markdown-videos-api.jorgenkh.no/youtube/TL19d21QrI4?si=IN8Ry-UTUDwv8sp-)](https://youtu.be/TL19d21QrI4?si=IN8Ry-UTUDwv8sp-)  
+
 ## Annexes audio-visuelles du mémoire
 
 Les **annexes audiovisuelles et numériques** du mémoire sont à consulter grâce aux liens ci-dessous.
